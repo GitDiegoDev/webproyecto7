@@ -152,7 +152,7 @@ body{
 
 .category-nav{
     position:sticky;
-    top:99px;
+    top:87px;
 
     z-index:90;
 
@@ -211,6 +211,7 @@ body{
 
 .menu-section{
     margin-bottom:60px;
+    scroll-margin-top: 150px;
 }
 
 .section-header{
@@ -729,7 +730,7 @@ body{
     }
 
     .category-nav{
-        top:92px;
+        top:87px;
     }
 
 }
