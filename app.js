@@ -12,21 +12,26 @@ const products = {
 
     menuDia: [
         {
-            id: "menu-casero",
+            id: "promo-1",
             emoji: "🍽️",
-            name: "Menú Casero",
-            description: "Consultar menú disponible del día.",
+            name: "Promo 1",
+            description: "Milanesa con puré o ensalada.",
             options: [
-                {
-                    variant: "Menú del Día",
-                    price: 7500
-                }
+                { variant: "Menú del Día", price: 7500 }
+            ]
+        },
+        {
+            id: "promo-2",
+            emoji: "🍲",
+            name: "Promo 2",
+            description: "Guiso de lentejas o mondongo.",
+            options: [
+                { variant: "Menú del Día", price: 7500 }
             ]
         }
     ],
 
     empanadas: [
-
         {
             id: "emp-carne",
             emoji: "🥟",
@@ -36,7 +41,6 @@ const products = {
                 { variant: "Docena", price: 14000 }
             ]
         },
-
         {
             id: "emp-pollo",
             emoji: "🥟",
@@ -46,7 +50,6 @@ const products = {
                 { variant: "Docena", price: 14000 }
             ]
         },
-
         {
             id: "emp-jq",
             emoji: "🥟",
@@ -56,7 +59,6 @@ const products = {
                 { variant: "Docena", price: 14000 }
             ]
         },
-
         {
             id: "emp-osobuco",
             emoji: "🥟",
@@ -69,7 +71,6 @@ const products = {
     ],
 
     pizzetas: [
-
         {
             id: "pizzeta",
             emoji: "🍕",
@@ -79,11 +80,9 @@ const products = {
                 { variant: "x8", price: 9000 }
             ]
         }
-
     ],
 
     hamburpizzas: [
-
         {
             id: "muzzarella",
             emoji: "🍔",
@@ -93,7 +92,6 @@ const products = {
                 { variant: "Entera", price: 20000 }
             ]
         },
-
         {
             id: "napolitana",
             emoji: "🍔",
@@ -103,7 +101,6 @@ const products = {
                 { variant: "Entera", price: 21000 }
             ]
         },
-
         {
             id: "jamon",
             emoji: "🍔",
@@ -113,7 +110,6 @@ const products = {
                 { variant: "Entera", price: 21000 }
             ]
         },
-
         {
             id: "choclo",
             emoji: "🍔",
@@ -123,17 +119,24 @@ const products = {
                 { variant: "Entera", price: 22500 }
             ]
         },
-
+        {
+            id: "huevo",
+            emoji: "🍔",
+            name: "Hamburpizza Huevo",
+            options: [
+                { variant: "1/2", price: 12500 },
+                { variant: "Entera", price: 22500 }
+            ]
+        },
         {
             id: "salchipapas",
             emoji: "🍔",
             name: "Hamburpizza Salchipapas",
             options: [
                 { variant: "1/2", price: 13500 },
-                { variant: "Entera", price: 22500 }
+                { variant: "Entera", price: 25000 }
             ]
         },
-
         {
             id: "especial",
             emoji: "🍔",
@@ -143,7 +146,111 @@ const products = {
                 { variant: "Entera", price: 27000 }
             ]
         }
+    ],
 
+    pizzas: [
+        {
+            id: "pizza-muzza",
+            emoji: "🍕",
+            name: "Muzzarella",
+            options: [{ variant: "Grande", price: 10000 }]
+        },
+        {
+            id: "pizza-especial",
+            emoji: "🍕",
+            name: "Especial",
+            options: [{ variant: "Grande", price: 12000 }]
+        },
+        {
+            id: "pizza-napolitana",
+            emoji: "🍕",
+            name: "Napolitana",
+            options: [{ variant: "Grande", price: 12000 }]
+        },
+        {
+            id: "pizza-jamon-morron",
+            emoji: "🍕",
+            name: "Jamón y Morrón",
+            options: [{ variant: "Grande", price: 13000 }]
+        },
+        {
+            id: "pizza-calabresa",
+            emoji: "🍕",
+            name: "Calabresa",
+            options: [{ variant: "Grande", price: 13000 }]
+        },
+        {
+            id: "pizza-fugazzeta",
+            emoji: "🍕",
+            name: "Fugazzeta",
+            options: [{ variant: "Grande", price: 13000 }]
+        }
+    ],
+
+    sandwiches: [
+        {
+            id: "sand-milanesa",
+            emoji: "🥪",
+            name: "Milanesa Completa",
+            description: "Con papas fritas.",
+            options: [{ variant: "Unidad", price: 8000 }]
+        },
+        {
+            id: "sand-lomo",
+            emoji: "🥪",
+            name: "Lomo Completo",
+            description: "Con papas fritas.",
+            options: [{ variant: "Unidad", price: 9000 }]
+        },
+        {
+            id: "sand-hamburguesa",
+            emoji: "🥪",
+            name: "Hamburguesa Completa",
+            description: "Con papas fritas.",
+            options: [{ variant: "Unidad", price: 7000 }]
+        }
+    ],
+
+    postres: [
+        {
+            id: "postre-flan",
+            emoji: "🍮",
+            name: "Flan Casero",
+            options: [{ variant: "Porción", price: 3000 }]
+        },
+        {
+            id: "postre-budin",
+            emoji: "🍮",
+            name: "Budín de Pan",
+            options: [{ variant: "Porción", price: 3000 }]
+        },
+        {
+            id: "postre-ensalada",
+            emoji: "🥗",
+            name: "Ensalada de Frutas",
+            options: [{ variant: "Porción", price: 3000 }]
+        }
+    ],
+
+    bebidas: [
+        {
+            id: "beb-gaseosa",
+            emoji: "🥤",
+            name: "Gaseosa 1.5L",
+            options: [{ variant: "Unidad", price: 3000 }]
+        },
+        {
+            id: "beb-cerveza",
+            emoji: "🍺",
+            name: "Cerveza 1L",
+            options: [{ variant: "Unidad", price: 3500 }]
+        },
+        {
+            id: "beb-agua",
+            emoji: "💧",
+            name: "Agua Mineral 500ml",
+            options: [{ variant: "Unidad", price: 1500 }]
+        }
     ]
 };
 
@@ -235,18 +342,13 @@ function createCard(product) {
 }
 
 function renderProducts() {
-
-    menuDiaContainer.innerHTML =
-    products.menuDia.map(createCard).join("");
-
-    empanadasContainer.innerHTML =
-    products.empanadas.map(createCard).join("");
-
-    pizzetasContainer.innerHTML =
-    products.pizzetas.map(createCard).join("");
-
-    hamburpizzasContainer.innerHTML =
-    products.hamburpizzas.map(createCard).join("");
+    Object.keys(products).forEach(category => {
+        const containerId = `${category}Container`;
+        const container = document.getElementById(containerId);
+        if (container) {
+            container.innerHTML = products[category].map(createCard).join("");
+        }
+    });
 }
 
 /* ==========================
