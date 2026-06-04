@@ -192,36 +192,28 @@ function createCard(product) {
         <div class="product-card">
 
             <div class="product-image">
-                ${product.emoji}
+                <span class="product-emoji">${product.emoji}</span>
             </div>
 
             <div class="product-content">
 
-                <h3 class="product-title">
-                    ${product.name}
-                </h3>
+                <div class="product-header">
+                    <h3 class="product-title">
+                        ${product.name}
+                    </h3>
+                    ${product.description ?
+                    `<p class="product-description">
+                        ${product.description}
+                    </p>` : ""}
+                </div>
 
-                ${product.description ?
-                `<p class="product-description">
-                    ${product.description}
-                </p>` : ""}
-
-                ${product.options.map(option => `
-
-                    <div class="product-option">
-
-                        <div>
-                            <strong>
-                                ${option.variant}
-                            </strong>
-                        </div>
-
-                        <div>
-
-                            <span class="option-price">
-                                ${formatPrice(option.price)}
-                            </span>
-
+                <div class="product-options">
+                    ${product.options.map(option => `
+                        <div class="product-option">
+                            <div class="option-info">
+                                <span class="option-variant">${option.variant}</span>
+                                <span class="option-price">${formatPrice(option.price)}</span>
+                            </div>
                             <button
                                 class="add-btn"
                                 onclick="addToCart(
@@ -230,16 +222,11 @@ function createCard(product) {
                                     ${option.price},
                                     '${product.emoji}'
                                 )">
-
                                 Agregar
-
                             </button>
-
                         </div>
-
-                    </div>
-
-                `).join("")}
+                    `).join("")}
+                </div>
 
             </div>
 
@@ -344,48 +331,17 @@ function renderCart() {
 
         return `
             <div class="cart-item">
-
-                <h4>
-                    ${item.emoji}
-                    ${item.name}
-                </h4>
-
-                <p>
-                    ${item.variant}
-                </p>
-
-                <p>
-                    ${formatPrice(subtotal)}
-                </p>
-
-                <div
-                    style="
-                    display:flex;
-                    gap:10px;
-                    margin-top:10px;
-                    ">
-
-                    <button
-                    onclick="changeQty(${index},-1)">
-                    -
-                    </button>
-
-                    <span>
-                        ${item.quantity}
-                    </span>
-
-                    <button
-                    onclick="changeQty(${index},1)">
-                    +
-                    </button>
-
-                    <button
-                    onclick="removeItem(${index})">
-                    Eliminar
-                    </button>
-
+                <h4>${item.emoji} ${item.name}</h4>
+                <div class="cart-item-details">
+                    <span>${item.variant}</span>
+                    <strong>${formatPrice(subtotal)}</strong>
                 </div>
-
+                <div class="cart-item-actions">
+                    <button class="qty-btn" onclick="changeQty(${index},-1)">-</button>
+                    <span class="qty-num">${item.quantity}</span>
+                    <button class="qty-btn" onclick="changeQty(${index},1)">+</button>
+                    <button class="remove-btn" onclick="removeItem(${index})">Eliminar</button>
+                </div>
             </div>
         `;
     }).join("");
